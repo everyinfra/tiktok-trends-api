@@ -1,6 +1,10 @@
 # TikTok Trends API
 
-Read TikTok trends from Python: the trending sounds chart (Top 50 or Viral 50) with use counts, and the videos under any hashtag with views, likes, comments and shares. Each call is one POST request to the EveryInfra API. A new account can try it with $1 of trial credit, no card needed.
+> **This repo has moved to [tiktok-api/tiktok-trends](https://github.com/everyinfra/tiktok-api/tree/main/tiktok-trends).** It is archived and no longer updated.
+>
+> **已并入 [tiktok-api/tiktok-trends](https://github.com/everyinfra/tiktok-api/tree/main/tiktok-trends)**，这个仓不再更新。
+
+Read TikTok trends from Python: the trending sounds chart (Top 50 or Viral 50) with use counts, and the videos under any hashtag with views, likes, comments and shares. Each call is one POST request to the EveryInfra API. 
 
 Also covers: TikTok trends API free, TikTok data API free.
 
@@ -24,8 +28,7 @@ Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_sour
 | [`tiktok/music_chart`](https://everyinfra.com/en/tiktok-api/music_chart?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_pricing) | $0.81 | 50 in our test |
 | [`tiktok/hashtag`](https://everyinfra.com/en/tiktok-api/hashtag?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_pricing) | $0.56 | 10 in our test |
 
-- You pay per call, not per month. Failed calls and empty results are not charged.
-- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_pricing) for how to claim it.
+- You pay per call, not per month. Failed calls are not charged.
 
 ## What you get
 
