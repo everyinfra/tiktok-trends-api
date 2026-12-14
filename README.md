@@ -15,17 +15,17 @@ python main.py sounds --chart viral50 --out sounds.csv
 python main.py hashtag booktok --out booktok.csv
 ```
 
-Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api#quickstart). Without `--out`, the script prints the first three rows as JSON.
+Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_quickstart#quickstart). Without `--out`, the script prints the first three rows as JSON.
 
 ## Price
 
 | Call | Price per 1,000 calls | Rows per call |
 |---|---|---|
-| [`tiktok/music_chart`](https://everyinfra.com/en/tiktok-api/music_chart?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api) | $0.81 | 50 in our test |
-| [`tiktok/hashtag`](https://everyinfra.com/en/tiktok-api/hashtag?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api) | $0.56 | 10 in our test |
+| [`tiktok/music_chart`](https://everyinfra.com/en/tiktok-api/music_chart?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_pricing) | $0.81 | 50 in our test |
+| [`tiktok/hashtag`](https://everyinfra.com/en/tiktok-api/hashtag?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_pricing) | $0.56 | 10 in our test |
 
 - You pay per call, not per month. Failed calls and empty results are not charged.
-- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api) for how to claim it.
+- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_pricing) for how to claim it.
 
 ## What you get
 
@@ -49,7 +49,7 @@ Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_sour
 
 Also returned, named as on the platform: `use_count`, `is_commercial`.
 
-Full parameter list: [TikTok music chart API](https://everyinfra.com/en/tiktok-api/music_chart?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api).
+Full parameter list: [TikTok music chart API](https://everyinfra.com/en/tiktok-api/music_chart?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_music_chart).
 
 ### `hashtag`
 
@@ -81,7 +81,7 @@ Full parameter list: [TikTok music chart API](https://everyinfra.com/en/tiktok-a
 
 Also returned, named as on the platform: `music`, `is_ad`, `is_pinned`, `is_sponsored`, `is_slideshow`, `has_shop_product`, `author_bio`, `author_is_verified`, `author_is_private`, `author_is_seller`, `author_following_count`, `author_like_count`, `author_video_count`.
 
-Full parameter list: [TikTok hashtag API](https://everyinfra.com/en/tiktok-api/hashtag?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api).
+Full parameter list: [TikTok hashtag API](https://everyinfra.com/en/tiktok-api/hashtag?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_hashtag).
 
 ## Tested
 
@@ -125,11 +125,11 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 
 - Slow actions (Instagram `user_posts`, for example) answer with a `job_id`. The script polls `GET /api/v1/jobs/{job_id}` every 5 seconds; polling is free.
 - Errors come back as JSON with a code, a message and whether you were charged. A missing parameter returns 422 before any charge.
-- The same key also works over MCP for Claude, Cursor and other AI agents: [docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api).
+- The same key also works over MCP for Claude, Cursor and other AI agents: [docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_how_it_works).
 
 ## More
 
-- [TikTok API on EveryInfra](https://everyinfra.com/en/tiktok-api?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api): every TikTok action, with prices and live health
+- [TikTok API on EveryInfra](https://everyinfra.com/en/tiktok-api?utm_source=github&utm_medium=example_repo&utm_campaign=tiktok-trends-api&utm_content=en_more): every TikTok action, with prices and live health
 - Other examples: [google-maps-scraper](https://github.com/everyinfra/google-maps-scraper) · [instagram-scraper-python](https://github.com/everyinfra/instagram-scraper-python) · [tiktok-scraper-python](https://github.com/everyinfra/tiktok-scraper-python) · [douyin-api-python](https://github.com/everyinfra/douyin-api-python)
 
 <!-- company-info -->
